@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>மேலே வீதி</title>
+<title>மேல வீதி</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <meta name="theme-color" content="#ffc421">
@@ -107,7 +107,7 @@ function render(){
  const form=login&&!user?`<form data-f="login">${inp('email','அட்மின் Email','','email','required')}${inp('pass','பாஸ்வேர்ட்','','password','required')}<button class="p full">உள்ளே செல்</button></form>`:'';
  const imp=admin&&loaded&&empty&&!dirty?'<div class="row"><b>பழைய விவரங்களைச் சேர்க்க backup.json ஃபைலைத் தேர்ந்தெடுங்கள்</b><input class="full" type="file" id="imp" accept=".json,application/json"></div>':'';
  const body=!loaded?'<p class="mut">தகவல் ஏற்றப்படுகிறது…</p>':`<div class="row"><b>வருடம்</b><select id="yr" aria-label="வருடம்">${Object.keys(D.years).sort().reverse().map(k=>`<option ${k==year?'selected':''}>${k}</option>`).join('')}</select></div>${imp}${page(view())}`;
- root.innerHTML=`<div class="w"><header><div class="dots">•••••</div><h1>மேலே வீதி</h1><div>பொங்கல் விளையாட்டுப் போட்டி</div></header>${form}${body}</div>${bar}`;
+ root.innerHTML=`<div class="w"><header><div class="dots">•••••</div><h1>மேல வீதி</h1><div>பொங்கல் விளையாட்டுப் போட்டி</div></header>${form}${body}</div>${bar}`;
 }
 const changed=()=>{dirty=true;msg='இன்னும் சேமிக்கவில்லை';edit=armed=null;render()};
 root.addEventListener('click',async e=>{
